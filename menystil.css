@@ -1,1 +1,37 @@
 
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.container {
+  display: flex; /* Lägger kolumnerna bredvid varandra */
+  min-height: 100vh;
+}
+
+#meny-plats {
+  width: 220px; /* Bredd på vänsterkolumnen */
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+}
+
+.sidomeny ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidomeny li {
+  margin-bottom: 10px;
+}
+
+.sidomeny a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.innehall {
+  flex: 1; /* Tar upp resten av skärmbredden */
+  padding: 20px;
+}
