@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <title>Min sida</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- Här laddas menyn in -->
+    <aside id="meny-plats"></aside>
+
+    <!-- Här skriver du sidans vanliga innehåll -->
+    <main class="innehall">
+      <h1>Välkommen till startsidan</h1>
+      <p>Detta är huvudinnehållet på sidan.</p>
+    </main>
+  </div>
+
+  <script>
+    fetch('meny.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('meny-plats').innerHTML = data;
+      });
+  </script>
+
+</body>
+</html>
